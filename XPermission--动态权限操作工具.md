@@ -8,10 +8,12 @@
 ```java
  <uses-permission android:name="android.permission.CALL_PHONE"/>
 ```
-####2、继承XActivity，你也可以用自己的BaseActivity继承XActivity，前面工程初始化时已经讲过
+####2、继承XActivity，你也可以用自己的BaseActivity继承XActivity
+在XActivity中已经进行了全局onRequestPermissionsResult()方法的回调，避免每个页面都要写。
 ####3、调用申请权限方法
 ```java
-XPermission.requestPermissions(Context context, int requestCode, String[] permissions, OnPermissionListener listener)
+XPermission.requestPermissions(Context context, 
+int requestCode, String[] permissions, OnPermissionListener listener)
 ```
 ##申请权限方法详解
 ```java
