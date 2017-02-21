@@ -1,11 +1,12 @@
 为方便查找，其目录如下所示：
 
-> - **[NoScrollGridView.java]**
+
+> - **[NoScrollGridView.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/widget/NoScrollGridView.java)**
 ```
 GridView嵌套在SrcollView中会出现显示不全的情况，通过设置不滚动来避免
 ```
 
-> - **解决ListView与ScrollView冲突→[NoScrollListView.java]**
+> - **[NoScrollListView.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/widget/NoScrollListView.java)**
 ```
 ListView嵌套在SrcollView中会出现显示不全的情况，通过设置不滚动来避免
 ```
