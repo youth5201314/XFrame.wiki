@@ -46,3 +46,7 @@ XLog.getFormatLog();//获取格式化后的完整打印信息
 
 ```
 ## 预览
+
+![效果示例](http://oceh51kku.bkt.clouddn.com/xlog_map_list.png)
+![效果示例](http://oceh51kku.bkt.clouddn.com/xlog_json.png)
+![效果示例](http://oceh51kku.bkt.clouddn.com/xlog_xml.png)
