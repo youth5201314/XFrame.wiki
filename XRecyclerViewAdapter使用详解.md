@@ -1,4 +1,3 @@
-#XRecyclerViewAdapter使用详解
 
 一个用于简化RecyclerView Adapter的开发库，包含添加Header，Footer，加载更多,加载失败，加载到底和支持多种布局，分割线工具类。
 `我们这里封装的adapter为了保证使用者的可定制性，并没有去改动去继承RecyclerView，而是通过改动adapter的方式来实现，
