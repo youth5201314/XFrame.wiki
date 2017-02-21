@@ -1,6 +1,7 @@
 为方便查找，其目录如下所示(内容持续更新中)：
 
 > - **[XAppUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XAppUtils.java)**
+
 |方法名|描述
 | --- | --- |
 |readMetaDataFromApplication|读取application节点meta-data 信息
@@ -15,5 +16,9 @@
 |getSign|获取应用签名
 |compareVersion|比较版本号的大小
 
+> - **[XBitmapUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XBitmapUtils.java)**
 
-
+|方法名|描述
+| --- | --- |
+|calculateInSampleSize|图片压缩处理（使用Options的方法）
+|getBitmapFromResource|
