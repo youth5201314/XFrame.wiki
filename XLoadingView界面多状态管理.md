@@ -7,7 +7,7 @@
 XLoadingView xLoadingView = XLoadingView.wrap(this);
 
 //第二种方法
-<com.youth.xframe.widget.XLoadingView xmlns:android="http://schemas.android.com/apk/res/android"
+<com.youth.xframe.widget.XLoadingView 
     android:id="@+id/xloading_view"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
