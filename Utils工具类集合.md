@@ -105,9 +105,105 @@
 |getMeasuredWidth|获取测量视图宽度
 |getMeasuredHeight|获取测量视图高度
 
+> - **[XEmptyUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XEmptyUtils.java)**
 
+|方法名|描述
+| --- | --- |
+|isEmpty|判断对象是否为null或长度数量为0
+|isSpace|判断字符串是否为null或全为空格
 
+> - **[XEncryptUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XEncryptUtils.java)**
 
+|方法名|描述
+| --- | --- |
+|MD5|MD5加密
+
+> - **[XFastBlurUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XFastBlurUtils.java)**
+
+|方法名|描述
+| --- | --- |
+|doBlur|对图片进行毛玻璃化
+
+> - **[XFormatTimeUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XFormatTimeUtils.java)**
+
+|方法名|描述
+| --- | --- |
+|getTimeSpanByNow1|格式化友好的时间差显示方式
+|getTimeSpanByNow2|格式化友好的时间差显示方式
+
+> - **[XKeyboardUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XKeyboardUtils.java)**
+
+|方法名|描述
+| --- | --- |
+|closeKeyboard|关闭打开的键盘
+|openKeyboard|打开键盘
+|clip|拷贝文档到黏贴板
+|toggleKeyboard|切换键盘的显示与隐藏
+|handleAutoCloseKeyboard|处理点击非 EditText 区域时，自动关闭键盘
+
+> - **[XNetworkUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XNetworkUtils.java)**
+
+|方法名|描述（注意：所需权限已经在方法描述上标明）
+| --- | --- |
+|openWirelessSettings|打开网络设置界面
+|getActiveNetworkInfo|获取活动网络信息
+|isConnected|判断网络是否连接
+|isAvailable|判断网络是否可用
+|ping|Android 判断是否能真正上网(避免连入wifi无网的状态)
+|getDataEnabled|判断移动数据是否打开
+|setDataEnabled|打开或关闭移动数据
+|is4G|判断网络是否是4G
+|getWifiEnabled|判断wifi是否打开
+|setWifiEnabled|打开或关闭wifi
+|isWifiConnected|判断wifi是否连接状态
+|isWifiAvailable|判断wifi数据是否可用
+|getNetworkOperatorName|获取网络运营商名称
+|getNetworkType|获取当前网络类型
+|getIPAddress|获取IP地址
+|getDomainAddress|获取域名的ip地址
+
+> - **[XOutdatedUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XOutdatedUtils.java)**
+
+|方法名|描述（这些方法主要是用来兼容一些过时的判断）
+| --- | --- |
+|setBackground|setBackgroundDrawable过时方法处理
+|getDrawable|getDrawable过时方法处理
+
+> - **[XPreferencesUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XPreferencesUtils.java)**
+
+|方法名|描述
+| --- | --- |
+|put|保存数据的方法
+|get|获取保存的数据的方法
+|remove|移除某个key值已经对应的值
+|clearAll|清除所有数据
+|contains|查询某个key是否已经存在
+|getAll|返回所有的键值对
+
+> - **[XRegexUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XRegexUtils.java)**
+
+|方法名|描述
+| --- | --- |
+|phoneNoHide|手机号码，中间4位星号替换
+|cardIdHide|银行卡号，保留最后4位，其他星号替换
+|idHide|身份证号，中间10位星号替换
+|checkUserName|简单验证用户名（）
+|checkPassword|简单验证密码（）
+|checkVehicleNo|是否为车牌号（川A88888）
+|checkIdCard|验证身份证号码
+|checkMobile|验证手机号码（支持国际格式）
+|checkPhone|验证固定电话号码
+|checkEmail|验证Email
+|checkDigit|验证整数（正整数和负整数）
+|checkDecimals|验证整数和浮点数（正负整数和正负浮点数）
+|checkBlankSpace|验证空白字符
+|checkChinese|验证中文
+|checkBirthday|验证日期（年月日）
+|checkURL|验证URL地址
+|checkPostcode|匹配中国邮政编码
+|checkIpAddress|匹配IP地址(简单匹配)
+|checkBankCard|校验银行卡卡号
+|getBankCardCheckCode|从不含校验位的银行卡卡号采用 Luhm 校验算法获得校验位
 
 
 
