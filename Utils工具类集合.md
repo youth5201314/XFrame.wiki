@@ -187,8 +187,9 @@
 |phoneNoHide|手机号码，中间4位星号替换
 |cardIdHide|银行卡号，保留最后4位，其他星号替换
 |idHide|身份证号，中间10位星号替换
-|checkUserName|简单验证用户名（）
-|checkPassword|简单验证密码（）
+|checkUserName|简单验证用户名（字母、数字、下划线）
+|checkNickName|简单验证昵称（字母、数字、汉字、下划线）
+|checkPassword|简单验证密码（6-16位、字母、数字、字符）
 |checkVehicleNo|是否为车牌号（川A88888）
 |checkIdCard|验证身份证号码
 |checkMobile|验证手机号码（支持国际格式）
@@ -204,7 +205,6 @@
 |checkIpAddress|匹配IP地址(简单匹配)
 |checkBankCard|校验银行卡卡号
 |getBankCardCheckCode|从不含校验位的银行卡卡号采用 Luhm 校验算法获得校验位
-
 
 
 
