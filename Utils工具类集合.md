@@ -62,6 +62,55 @@
 |emboss|浮雕效果处理
 |yuvLandscapeToPortrait|将YUV格式的图片的源数据从横屏模式转为竖屏模式
 
+> - **[XDateUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XDateUtils.java)**
+
+|方法名|描述（以下方法都有不同参数调用的方法）
+| --- | --- |
+|getSimpleDateFormat|获取SimpleDateFormat实例（解决线程不安全）
+|getCurrentDate|获取当前时间的字符串
+|format|日期时间格式化
+|millis2String|将时间戳转为时间字符串
+|string2Millis|将时间字符串转为时间戳
+|string2Date|将时间字符串转为Date类型
+|date2String|将Date类型转为时间字符串
+|date2Millis|将Date类型转为时间戳
+|millis2Date|将时间戳转为Date类型
+|getTwoDataDifference|获取与当前时间的时间差
+|isSameDay|判断是否同一天
+|isLeapYear|判断是否闰年
+|getWeek|获取星期
+|getWeekIndex|获取星期序号
+|getWeekOfMonth|获取月份中的第几周
+|getWeekOfYear|获取年份中的第几周
+|getChineseZodiac|获取生肖
+|getZodiac|获取星座
+
+> - **[XDensityUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XDensityUtils.java)**
+
+|方法名|描述
+| --- | --- |
+|dp2px|dp转px
+|px2dp|px转dp
+|sp2px|sp转px
+|px2sp|px转sp
+|applyDimension|各种单位转换
+|getScreenWidth|获取屏幕的宽度
+|getScreenHeight|获取屏幕的高度
+|getScreenRealHeight|获取屏幕真正的高度
+|getStatusBarHeight|获取顶部状态栏高度
+|getNavigationBarHeight|获取底部导航栏高度
+|checkDeviceHasNavigationBar|检测是否具有底部导航栏(有bug，希望大家能修复)
+|forceGetViewSize|在onCreate中获取视图的尺寸
+|measureView|测量视图尺寸
+|getMeasuredWidth|获取测量视图宽度
+|getMeasuredHeight|获取测量视图高度
+
+
+
+
+
+
+
 
 
 
