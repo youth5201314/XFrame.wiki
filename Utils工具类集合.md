@@ -1,4 +1,8 @@
 为方便查找，其目录如下所示(内容持续更新中)：
+> - **[XHandler.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XHandler.java)**
+```
+这个类是拷贝的WeakHandler，只是改了下名字方便代码提示。
+```
 
 > - **[XAppUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XAppUtils.java)**
 
