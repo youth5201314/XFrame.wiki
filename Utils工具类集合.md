@@ -172,6 +172,7 @@
 | --- | --- |
 |setBackground|setBackgroundDrawable过时方法处理
 |getDrawable|getDrawable过时方法处理
+|getColor|getColor过时方法处理
 
 > - **[XPreferencesUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XPreferencesUtils.java)**
 
@@ -209,7 +210,6 @@
 |checkIpAddress|匹配IP地址(简单匹配)
 |checkBankCard|校验银行卡卡号
 |getBankCardCheckCode|从不含校验位的银行卡卡号采用 Luhm 校验算法获得校验位
-
 
 
 
