@@ -7,7 +7,7 @@
 XLoadingView xLoadingView = XLoadingView.wrap(this);
 
 //第二种方法
-<com.youth.xframe.widget.XLoadingView 
+<com.youth.xframe.widget.loadingview.XLoadingView 
     android:id="@+id/xloading_view"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -21,7 +21,7 @@ XLoadingView xLoadingView = XLoadingView.wrap(this);
 
     这里包裹你的布局文件
 
-</com.youth.xframe.widget.XLoadingView>
+</com.youth.xframe.widget.loadingview.XLoadingView>
 ```
 ####方法调用
 ```java
