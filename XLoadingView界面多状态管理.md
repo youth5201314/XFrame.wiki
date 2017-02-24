@@ -10,12 +10,7 @@ XLoadingView xLoadingView = XLoadingView.wrap(this);
 <com.youth.xframe.widget.loadingview.XLoadingView 
     android:id="@+id/xloading_view"
     android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    app:emptyView="自定义空布局"
-    app:errorView="自定义错误布局"
-    app:loadingView="自定义加载布局"
-    app:noNetworkView="自定义无网络布局">
+    android:layout_height="match_parent">
     
     自定义布局你可以剔出到style中统一引用，方便更新
 
@@ -23,10 +18,35 @@ XLoadingView xLoadingView = XLoadingView.wrap(this);
 
 </com.youth.xframe.widget.loadingview.XLoadingView>
 ```
-##注意事项
-* 在自定义无网络界面和加载失败界面时的“点击重试”按钮，可以不限控件类型，但是必须id引用“android:id="@id/xloading_retry"”
+####页面自定义
 
-####方法调用
+##注意事项
+
+`在自定义无网络界面和加载失败界面时的<点击重试>按钮，可以不限控件类型，但是必须id引用<android:id="@id/xloading_retry">`
+
+```
+第一种方法：在Application中全局自定义：
+
+XFrame.initXLoadingView()
+      .setErrorViewResId("传入布局文件id")
+      .setEmptyViewResId("传入布局文件id")
+      .setLoadingViewResId("传入布局文件id")
+      .setNoNetworkViewResId("传入布局文件id");
+
+第二种方法：在布局文件中自定义：（全局就配置成style调用，局部就直接使用就行）
+
+<com.youth.xframe.widget.loadingview.XLoadingView 
+    android:id="@+id/xloading_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:emptyView="自定义空布局"
+    app:errorView="自定义错误布局"
+    app:loadingView="自定义加载布局"
+    app:noNetworkView="自定义无网络布局">
+```
+
+####页面状态切换方法调用
 ```java
 //显示空布局
 xLoadingView.showEmpty();
