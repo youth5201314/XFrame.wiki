@@ -23,6 +23,9 @@ XLoadingView xLoadingView = XLoadingView.wrap(this);
 
 </com.youth.xframe.widget.loadingview.XLoadingView>
 ```
+##注意事项
+* 在自定义无网络界面和加载失败界面时的“点击重试”按钮，可以不限控件类型，但是必须id引用“android:id="@id/xloading_retry"”
+
 ####方法调用
 ```java
 //显示空布局
