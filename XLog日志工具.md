@@ -56,3 +56,7 @@ XLog.getFormatLog();//获取格式化后的完整打印信息
 * xml数据<br>
 
 ![效果示例](http://oceh51kku.bkt.clouddn.com/xlog_xml.png)<br>
+
+## Log打印设置
+* 有人问我怎么让打印的日志没有前面的日期，包名等等，让我提供一个方法，我解释下打印日志调用的是系统的println_native方法java层面是无法更改的，但是你们可以通过编译器设置过滤掉！
+![效果示例](http://oceh51kku.bkt.clouddn.com/log_setting.png)
