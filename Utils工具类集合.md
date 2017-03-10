@@ -4,6 +4,15 @@
 这个类是拷贝的WeakHandler，只是改了下名字方便代码提示。
 ```
 
+> - **[XOutdatedUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XOutdatedUtils.java)**
+
+|方法名|描述（这些方法主要是用来兼容一些过时的判断）
+| --- | --- |
+|setBackground|setBackgroundDrawable过时方法处理
+|getDrawable|getDrawable过时方法处理（增加指定theme参数）
+|getColor|getColor过时方法处理（增加指定theme参数）
+|getColorStateList|getColorStateList过时方法处理（增加指定theme参数）
+
 > - **[XAppUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XAppUtils.java)**
 
 |方法名|描述
@@ -165,14 +174,6 @@
 |getNetworkType|获取当前网络类型
 |getIPAddress|获取IP地址
 |getDomainAddress|获取域名的ip地址
-
-> - **[XOutdatedUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XOutdatedUtils.java)**
-
-|方法名|描述（这些方法主要是用来兼容一些过时的判断）
-| --- | --- |
-|setBackground|setBackgroundDrawable过时方法处理
-|getDrawable|getDrawable过时方法处理
-|getColor|getColor过时方法处理
 
 > - **[XPreferencesUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XPreferencesUtils.java)**
 
