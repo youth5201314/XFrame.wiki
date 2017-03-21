@@ -1,21 +1,21 @@
 简化Android动态权限管理的操作
 
-##使用方法
+## 使用方法
 
 `以拨打电话为例`
 
-####1、首先AndroidManifest中配置必要的权限
+#### 1、首先AndroidManifest中配置必要的权限
 ```java
  <uses-permission android:name="android.permission.CALL_PHONE"/>
 ```
-####2、继承XActivity，你也可以用自己的BaseActivity继承XActivity
+#### 2、继承XActivity，你也可以用自己的BaseActivity继承XActivity
 在XActivity中已经进行了全局onRequestPermissionsResult()方法的回调，避免每个页面都要写。
-####3、调用申请权限方法
+#### 3、调用申请权限方法
 ```java
 XPermission.requestPermissions(Context context, 
 int requestCode, String[] permissions, OnPermissionListener listener)
 ```
-##申请权限方法详解
+## 申请权限方法详解
 ```java
 /**
  申请权限
