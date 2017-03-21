@@ -1,7 +1,8 @@
 简单实用的页面状态统一管理 ，加载中、无网络、无数据、出错等状态的随意切换
 
-##使用方法
-####1、包裹并替换内容元素
+## 使用方法
+
+#### 1、包裹并替换内容元素
 ```java
 //包裹并替换内容元素：这种方法不一定兼容各种场景，如果不行请用第二种方法
 XLoadingView xLoadingView = XLoadingView.wrap(this);
@@ -18,7 +19,7 @@ XLoadingView xLoadingView = XLoadingView.wrap(this);
 
 </com.youth.xframe.widget.loadingview.XLoadingView>
 ```
-####页面自定义
+#### 页面自定义
 
 * 注意事项
 
@@ -46,7 +47,7 @@ XFrame.initXLoadingView()
     app:noNetworkView="自定义无网络布局">
 ```
 
-####页面状态切换方法调用
+#### 页面状态切换方法调用
 ```java
 //显示空布局
 xLoadingView.showEmpty();
