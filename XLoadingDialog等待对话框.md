@@ -1,13 +1,21 @@
 简单的加载等待对话框
 
-##使用方法
+## 简单使用方法
 ```java
 //显示默认对话框
 XLoadingDialog.with(this).show();
-//显示不可手动取消的对话框
-XLoadingDialog.with(this).setCanceled(false).show();
-//显示自定义消息的对话框
-XLoadingDialog.with(this).setMessage("我正在加载中...").show();
-//取消显示的对话框
+//取消显示的对话框（setCanceled(false)时必须手动调用）
 XLoadingDialog.with(this).dismiss();
 ```
+## 最全方法用法
+```
+ XLoadingDialog.with(this)
+      .setCanceled(false) //设置手动不可取消
+      .setOrientation(XLoadingDialog.HORIZONTAL) //设置显示方式（水平或者垂直）
+      .setBackgroundColor(Color.parseColor("#aa000000"))//设置对话框背景
+      .setMessageColor(Color.WHITE)//设置消息字体颜色
+      .setMessage("我正在加载中...")//设置消息文本
+      .show();//显示对话框
+```
+## 预览
+
