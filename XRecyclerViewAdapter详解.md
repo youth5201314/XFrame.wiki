@@ -3,7 +3,7 @@
 `我们这里封装的adapter为了保证使用者的可定制性，并没有去改动去继承RecyclerView，而是通过改动adapter的方式来实现，
 使用者不需要为了本框架没有某个功能而纠结，你完全可以和其他自定义RecyclerView配合使用。`
 
-####方法使用
+#### 方法使用
 
 * 添加分割线
 ```java
@@ -26,8 +26,10 @@ adapter.setOnItemClickListener(new XRecyclerViewAdapter.OnItemClickListener() {
                 
    }
 });
-       
-adapter.isLoadMore(true);//开启加载更多功能,默认关闭
+   
+//开启加载更多功能,默认关闭    
+adapter.isLoadMore(true);
+
 //加载更多事件
 adapter.setOnLoadMoreListener(new XRecyclerViewAdapter.OnLoadMoreListener() {
    @Override
@@ -45,7 +47,7 @@ recyclerView.setAdapter(adapter);
 
 ```
 
-####单一布局Adapter使用示例
+#### 单一布局Adapter使用示例
 ```java
  class TestAdapter extends XRecyclerViewAdapter<String> {
 
@@ -63,7 +65,7 @@ recyclerView.setAdapter(adapter);
         }
     }
 ```
-####多状态布局Adapter使用示例
+#### 多状态布局Adapter使用示例
 ```java
 
 public class News {
@@ -78,10 +80,7 @@ public class News {
     private String author;
     private String time;
 }
-
-
-
- class MultiTypeAdapter extends XRecyclerViewAdapter<News> {
+class MultiTypeAdapter extends XRecyclerViewAdapter<News> {
 
         public MultiTypeAdapter(@NonNull RecyclerView mRecyclerView, List<News> dataLists) {
             super(mRecyclerView, dataLists);
@@ -120,5 +119,5 @@ public class News {
                     break;
             }
         }
-    }
+}
 ```
