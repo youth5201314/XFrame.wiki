@@ -1,6 +1,6 @@
 实现简单漂亮的吐司，这个工具集成修改于[GrenderG/Toasty](https://github.com/GrenderG/Toasty)，你也可以用原作者的。
 
-##使用方法
+## 使用方法
 ```java
 
 XToast.error("错误的吐司！");
