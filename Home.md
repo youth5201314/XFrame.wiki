@@ -1,6 +1,6 @@
-#XFrame — Android快速开发框架
+# XFrame — Android快速开发框架
 
-##使用步骤 
+## 使用步骤 
 
 #### Step 1.依赖XFrame
 Gradle 
@@ -37,7 +37,7 @@ XFrame.init(this);
 
 在UI层，主要对Activity、Fragment进行了封装。
 
-####XActivity
+#### XActivity
 项目的Activity可直接继承XActivity，也可重新写一个基类Activity并让其继承XActivity，子类Activity必须实现这三个方法：
 ```java
  //返回布局文件id
@@ -48,7 +48,7 @@ XFrame.init(this);
  void initView();
 ```
 
-####XFragment
+#### XFragment
 项目的Fragment可直接继承XFragment，也可重新写一个基类Fragment并让其继承XFragment，子类Fragment必须实现这三个方法：
 ```java
  //返回布局文件id
