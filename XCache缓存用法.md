@@ -27,18 +27,18 @@
 XCache mCache = XCache.get(this);
 
 //添加数据,value可以为不同类型，自己举一反三
-mCache.put("test_key1", "test value");
-mCache.put("test_key2", "test value", 10);//保存10秒，如果超过10秒去获取这个key，将为null
-mCache.put("test_key3", "test value", ACache.TIME_DAY);//保存一天，如果超过两天去获取这个key，将为null
+mCache.put("key", "value");
+//如果超过你设定的时间后，去获取这个key，将返回null
+mCache.put("key", "value", 10);//保存10秒
+mCache.put("key", "value", ACache.TIME_DAY);//保存一天
 
 //获取数据
-String value = mCache.getAsString("test_key1");
-JSONObject value = mCache.getAsJSONObject("test_key1");
-JSONArray value = mCache.getAsJSONArray("test_key1");
-byte[] value = mCache.getAsBinary("test_key1");
-Object value = mCache.getAsObject("test_key1");
-Bitmap value = mCache.getAsBitmap("test_key1");
-Drawable value = mCache.getAsDrawable("test_key1");
+String value = mCache.getAsString("key");
+JSONObject value = mCache.getAsJSONObject("key");
+JSONArray value = mCache.getAsJSONArray("key");
+byte[] value = mCache.getAsBinary("key");
+Object value = mCache.getAsObject("key");
+Bitmap value = mCache.getAsBitmap("key");
+Drawable value = mCache.getAsDrawable("key");
 
 ```
-
