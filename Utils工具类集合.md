@@ -45,6 +45,7 @@
 |getBitmapFromView|从View获取Bitmap
 |getBitmapFromView2|将View的对象转换成bitmap
 |getBitmapFromDrawable|将Drawable转化为Bitmap
+|getDrawableFromBitmap|将Bitmap转化为Drawable
 |combineImages|合并Bitmap
 |zoom|放大缩小图片
 |getRoundedCornerBitmap|获得圆角的Bitmap
