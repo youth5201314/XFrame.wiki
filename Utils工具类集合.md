@@ -18,6 +18,8 @@
 |方法名|描述
 | --- | --- |
 |readMetaDataFromApplication|读取application节点meta-data 信息
+|startApp|通过包名打开APP
+|isInstallApp|通过包名判断是否安装了APP
 |installApk|打开并安装文件
 |uninstallApk|卸载程序
 |isRunningForeground|判断是否前台运行
@@ -131,6 +133,10 @@
 |方法名|描述
 | --- | --- |
 |MD5|MD5加密
+|encryptDES|DES加密
+|decryptDES|DES解密
+|encryptAES|AES加密
+|decryptAES|AES解密
 
 > - **[XFastBlurUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XFastBlurUtils.java)**
 
