@@ -133,10 +133,6 @@
 |方法名|描述
 | --- | --- |
 |MD5|MD5加密
-|encryptDES|DES加密
-|decryptDES|DES解密
-|encryptAES|AES加密
-|decryptAES|AES解密
 
 > - **[XFastBlurUtils.java](https://github.com/youth5201314/XFrame/blob/master/xframe/src/main/java/com/youth/xframe/utils/XFastBlurUtils.java)**
 
