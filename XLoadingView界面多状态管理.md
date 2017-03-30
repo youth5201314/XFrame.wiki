@@ -24,7 +24,9 @@ XLoadingView xLoadingView = XLoadingView.wrap(this);
 * 注意事项
 
 1、 `在自定义无网络界面和加载失败界面时的<点击重试>按钮，可以不限控件类型，但是必须id引用<android:id="@id/xloading_retry">`
+
 2、 `如果你没有设置指定的xloading_retry为id，那么系统默认为点击整个view为回调事件`
+
 ```
 第一种方法：在Application中全局自定义：
 
