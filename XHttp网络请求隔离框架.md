@@ -62,3 +62,8 @@ public class CustomHttpEngine implements IHttpEngine {
     }
 }
 ```
+## 6、公用方法
+```
+ //获取类型,我们在进行json解析时，并不知道是什么类型，那么通过这个方法获取吧！
+ Class<?> cls= XHttp.analysisClassInfo(callBack);
+```
