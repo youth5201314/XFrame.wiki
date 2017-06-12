@@ -8,6 +8,7 @@
  *  4：可以自定义Http引擎实现类，可以随意扩展功能。
 
 ## 3、初始化 XHttp 引擎？
+自定义引擎案例：
 [AsyncHttpEngine](https://github.com/youth5201314/XFrame/tree/master/app/src/main/java/com/youth/xf/http/AsyncHttpEngine.java)
 [OKHttpEngine](https://github.com/youth5201314/XFrame/tree/master/app/src/main/java/com/youth/xf/http/OKHttpEngine.java)
 [VolleyHttpEngine](https://github.com/youth5201314/XFrame/tree/master/app/src/main/java/com/youth/xf/http/VolleyHttpEngine.java)
@@ -36,7 +37,7 @@ public class App extends XApplication {
  *         传入String 返回类型就是String
  *         传入你的实体类，就会自动解析为你的实体类（这个代码需要在Http引擎中实现）
  */
- XHttp.obtain().get(url, null, new HttpCallBack<String>() {
+ XHttp.obtain().get(url, params , new HttpCallBack<String>() {
             @Override
             public void onSuccess(String result) {   
             }
