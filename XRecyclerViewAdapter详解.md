@@ -39,7 +39,7 @@ adapter.setOnLoadMoreListener(new XRecyclerViewAdapter.OnLoadMoreListener() {
 
    @Override
    public void onLoadMore() {//加载更多回调方法
-                
+
    }
 });
 
@@ -121,3 +121,38 @@ class MultiTypeAdapter extends XRecyclerViewAdapter<News> {
         }
 }
 ```
+
+#### adapter方法列表
+```
+showLoadError();//显示加载错误
+showLoadComplete();//没有更多数据了
+isLoadMore(true);//开启加载更多功能,默认关闭   
+addHeaderView(headerView);//添加header，可以添加多个
+addFooterView(footerView);//添加footer，可以添加多个
+removeFooterView(footerView);//移除footer
+removeHeaderView(footerView);//移除header
+getItemCount();//获取总item数量包括头尾
+getDataCount();//获取数据item数量
+getHeaderCount()//获取header数量
+getFooterCount()//获取footer数量
+setOnLoadMoreListener()设置加载更多监听
+setOnItemClickListener()设置点击事件
+setOnItemLongClickListener()设置长按事件
+setDataLists(List<T> datas)//设置数据集合（清空以前的集合数据,在重新添加，不同于addAll是直接添加）
+getItem(int position)//获取指定位置的数据
+getDataLists()//获取数据集合
+add(T data)//添加数据条目
+add(int position, T data)//在指定位置添加数据条目
+addAll(List<T> datas) //添加数据条目集合
+addAll(int position,List<T> datas) //在指定位置添加数据条目集合
+remove(int position)//删除指定索引数据条目
+remove(T data)//删除指定数据条目
+replace(int location, T newData) //替换指定索引的数据条目
+replace(T oldData, T newData) //替换指定数据条目
+move(int fromPosition, int toPosition)//交换两个数据条目的位置
+clear() 清空
+```
+
+
+
+
