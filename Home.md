@@ -6,7 +6,7 @@
 Gradle 
 ```groovy
 dependencies{
-    compile 'com.youth.xframe:xframe:1.1.0' 
+    compile 'com.youth.xframe:xframe:+' 
 }
 ```
 或者引用本地lib
