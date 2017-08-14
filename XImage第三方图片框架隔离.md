@@ -11,7 +11,7 @@ public class App extends XApplication {
     @Override
     public void onCreate() {
         super.onCreate();
-     /**
+       /**
          * 初始化全局图片加载框架
          * GlideImageLoader为你的图片加载框架实现类（你可以自行实现，这里就是共glide举例）
          */
