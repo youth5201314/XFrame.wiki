@@ -23,15 +23,19 @@ public class App extends XApplication {
 ```
 XImage.getInstance().load(view,imageUrl);
 XImage.getInstance().load(view,imageUrl,defaultImage);
+XImage.getInstance().load(view,imageUrl,transformation);//加载指定形状的图片
 ```
 ## 4、自定义ImageLoader，这里用glide举例
 ```
 public class GlideImageLoader implements ImageLoader {
 
     private Context mContext;
+    //将形状的实现类放在这里，是为了更换框架时，只用修改这就行了，你也可以自己思考更优方案
+    //public static GlideCircleTransform circleTransform;
 
     public GlideImageLoader(Context context) {
         this.mContext=context;
+        //circleTransform=new GlideCircleTransform(mContext);
     }
 
     @Override
@@ -48,6 +52,17 @@ public class GlideImageLoader implements ImageLoader {
                 .load(imageUrl)
                 .crossFade()
                 .placeholder(defaultImage)
+                .into(imageView);
+    }
+
+    //加载指定形状的图片，不需要留空就行了
+    @Override
+    public void load(ImageView imageView, Object imageUrl, Object transformation) {
+        Glide.with(mContext)
+                .load(imageUrl)
+                .crossFade()
+                 //这里需要强转成当前框架的实现类型，这里是glide举例
+                .transform((BitmapTransformation) transformation)
                 .into(imageView);
     }
 }
