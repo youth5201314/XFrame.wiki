@@ -109,13 +109,9 @@ class MultiTypeAdapter extends XRecyclerViewAdapter<News> {
                 case News.TYPE_SINGLE_PICTURE:
                     holder.setText(R.id.newTitle, data.getTitle())
                             .setText(R.id.newAuthor,data.getAuthor())
-                            .setText(R.id.newTime,data.getTime());
-                    ImageView view=holder.getView(R.id.newImage);
-                    Glide.with(XFrame.getContext())
-                            .load(data.getImageUrl())
-                            .crossFade()
-                            .transform(new GlideCircleTransform(XFrame.getContext()))
-                            .into(view);
+                            .setText(R.id.newTime,data.getTime())
+                            .setImageUrl(R.id.newImage,data.getImageUrl(),new GlideCircleTransform(getContext()));
+                    
                     break;
             }
         }
