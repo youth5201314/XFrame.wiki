@@ -2,7 +2,7 @@
 
 ## 简单使用方法
 ```java
-//显示默认对话框
+//显示默认对话框（默认水平显示）
 XLoadingDialog.with(this).show();
 //取消显示的对话框（setCanceled(false)时必须手动调用）
 XLoadingDialog.with(this).dismiss();
